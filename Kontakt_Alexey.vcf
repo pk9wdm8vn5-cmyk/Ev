@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Ev//Phone package//RU
+N:;;;;
+FN:Алексей
+NICKNAME:Алексей
+TEL;TYPE=CELL,VOICE,PREF:+79281888851
+TEL;TYPE=CELL;VALUE=uri:tel:+79281888851
+EMAIL;TYPE=INTERNET:leha_e8282@mail.ru
+NOTE:Российский мобильный · код 928 (МегаФон\, СКФО)\nФорматы: +7 (928) 188-88-51 · 8 (928) 188-88-51 · +79281888851
+CATEGORIES:Личное
+REV:2026-08-16T09:20:00Z
+END:VCARD

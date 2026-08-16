@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="Контакт"/>
+<meta name="theme-color" content="#003366"/>
+<title>Алексей · +7 (928) 188-88-51</title>
+<style>
+  :root { --navy:#003366; --blue:#0066CC; --bg:#F2F2F7; --card:#fff; --text:#1C1C1E; --gray:#8E8E93; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    background: var(--navy);
+    color: #fff;
+    padding: 28px 20px 22px;
+  }
+  header h1 { margin: 0; font-size: 1.4rem; }
+  header p { margin: 6px 0 0; opacity: .85; font-size: .9rem; }
+  .wrap { padding: 16px; max-width: 480px; margin: 0 auto; width: 100%; flex: 1; }
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06);
+  }
+  .label { font-size: .75rem; color: var(--gray); text-transform: uppercase; letter-spacing: .04em; }
+  .phone {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 6px 0 0;
+    letter-spacing: .02em;
+  }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: .95rem;
+  }
+  .row:last-child { border-bottom: none; }
+  .row span:last-child { font-family: ui-monospace, Menlo, monospace; color: var(--navy); text-align: right; }
+  .actions { display: grid; gap: 10px; margin-top: 4px; }
+  a.btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 16px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  a.call { background: var(--blue); color: #fff; }
+  a.sms { background: #E8F1FB; color: var(--navy); }
+  a.vcf { background: var(--navy); color: #fff; }
+  footer { text-align: center; color: var(--gray); font-size: .75rem; padding: 16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Алексей</h1>
+  <p>Контакт для iPhone · МегаФон · 928</p>
+</header>
+<div class="wrap">
+  <section class="card">
+    <div class="label">Мобильный</div>
+    <p class="phone">+7 (928) 188-88-51</p>
+  </section>
+
+  <section class="card">
+    <div class="row"><span>Международный</span><span>+7 (928) 188-88-51</span></div>
+    <div class="row"><span>Национальный</span><span>8 (928) 188-88-51</span></div>
+    <div class="row"><span>E.164</span><span>+79281888851</span></div>
+    <div class="row"><span>Только цифры</span><span>79281888851</span></div>
+    <div class="row"><span>Email</span><span>leha_e8282@mail.ru</span></div>
+  </section>
+
+  <section class="card actions">
+    <a class="btn call" href="tel:+79281888851">Позвонить</a>
+    <a class="btn sms" href="sms:+79281888851">Написать SMS</a>
+    <a class="btn vcf" href="Kontakt_Alexey.vcf">Добавить в Контакты (.vcf)</a>
+  </section>
+</div>
+<footer>Импорт: откройте .vcf → «Создать новый контакт»</footer>
+</body>
+</html>
